@@ -1,0 +1,41 @@
+{
+    "name": "winplaybox/my-package",
+    "description": "One-sentence description of the package.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "php"
+    ],
+    "homepage": "https://github.com/winplaybox-npm/my-package",
+    "support": {
+        "issues": "https://github.com/winplaybox-npm/my-package/issues",
+        "source": "https://github.com/winplaybox-npm/my-package"
+    },
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "phpstan/phpstan": "^2.1",
+        "friendsofphp/php-cs-fixer": "^3.75"
+    },
+    "autoload": {
+        "psr-4": {
+            "Winplaybox\\MyPackage\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Winplaybox\\MyPackage\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse",
+        "cs": "php-cs-fixer fix --dry-run --diff"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {}
+    }
+}
